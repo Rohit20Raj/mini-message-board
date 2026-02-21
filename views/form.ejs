@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/form.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <title>Form - Mini Messageboard</title>
+</head>
+
+<body>
+    <div class="form-container">
+        <p class="heading">
+            New Message
+        </p>
+        <form method="post" action="/new" class="form-body">
+            <div class="form-input-container">
+                <div class="input-container" id="author-name">
+                    <label for="name-input">
+                        Author Name
+                    </label>
+                    <input placeholder="John Doe" type="text" id="name-input" name="authorName" required />
+                </div>
+                <div class="input-container" id="message-text">
+                    <label for="message-input">
+                        Message Text
+                    </label>
+                    <textarea placeholder="Enter your message" type="text" id="message-input" name="messageText"
+                        rows="4" required></textarea>
+                </div>
+            </div>
+            <button type="submit" class="submit-btn">
+                Submit
+            </button>
+    </div>
+    </div>
+</body>
+
+</html>
